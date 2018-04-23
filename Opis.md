@@ -1,7 +1,9 @@
 **1. Opis problemu**
+
 Celem projektu jest zaimplementowanie system webowego do rozwiązywania zadań i problemów w czasie rzeczywistym. Celem naszego modułu jest implementacja 4 modułów dostarczających funkcjonalność wybranych gier logicznych. Zadaniem każdego modułu jest uruchomienie gry, umożliwienie rozgrywki i zwrócenie wyniku do serwera.
 
 **2. Opis produktu i użytkownika**
+
 Produktem są moduły implementujące mechanizm rozgrywki w różne gry logiczne.
 Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce. Moduły będą współpracować z serwerem - odbieranie żądania rozpoczęcia rozgrywki i przekazanie końcowego wyniku. 
 
@@ -20,6 +22,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 * czas rozgrywki powinien wynosić 1-3 minut
 
 **5. Opis i zasady gier**
+
 Memo - [opis](https://en.wikipedia.org/wiki/Concentration_(game))
 Zasady rozgrywki:
 
