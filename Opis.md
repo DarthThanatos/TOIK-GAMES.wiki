@@ -24,13 +24,17 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 **5. Opis i zasady gier**
 
 Memo - [opis](https://en.wikipedia.org/wiki/Concentration_(game))
+
 Zasady rozgrywki:
 
 Saper - [opis](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
+
 Zasady rozgrywki:
 
 Snake - [opis](https://en.wikipedia.org/wiki/Snake_(video_game_genre))
+
 Zasady rozgrywki:
 
 Sudoku - [opis](https://en.wikipedia.org/wiki/Sudoku)
+
 Zasady rozgrywki:
