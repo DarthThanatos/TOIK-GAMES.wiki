@@ -26,7 +26,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 Memo - [opis](https://en.wikipedia.org/wiki/Concentration_(game))
 
 Zasady rozgrywki:
-
+--------------------------------------------------------------------------------------
 Saper - [opis](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
 
 Zasady rozgrywki: Gra kończy się w chwili poprawnego rozwiązania planszy lub gdy gracz przegra poprzez odkrycie pola na której jest mina. Wynik końcowy jest przeliczany proporcjonalnie do ilości pól które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Rozwiązanie częściowe w ilości 50 pól skutkuje otrzymaniem 50/(10x10) = 0.5 punktu. Poziom trudności dla danego przedziału wiekowego wygląda następująco:
