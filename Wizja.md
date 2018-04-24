@@ -1,6 +1,6 @@
 **1. Opis problemu**
 
-Celem projektu jest zaimplementowanie system webowego do rozwiązywania zadań i problemów w czasie rzeczywistym. Celem naszego modułu jest implementacja 4 modułów dostarczających funkcjonalność wybranych gier logicznych/zręcznościowych. Zadaniem każdego modułu jest poznanie zasad gry, uruchomienie gry, umożliwienie rozgrywki i zwrócenie wyniku do serwera. Ważnym wspólną operacją wstępną przed załadowaniem modułów jest wpisanie swojego imienia i, co ważniejsze, swojego wieku, aby na jego podstawie skonfigurować trudność rozgrywki. Ważnym jest podanie mechaniki/reguł/zasad gry w postaci czytelnej instrukcji umieszczonej w widocznym miejscu.
+Celem projektu jest zaimplementowanie system webowego do rozwiązywania zadań i problemów w czasie rzeczywistym. Celem naszego modułu jest implementacja 4 modułów dostarczających funkcjonalność wybranych gier logicznych/zręcznościowych. Zadaniem każdego modułu jest poznanie zasad gry, uruchomienie gry, umożliwienie rozgrywki i zwrócenie wyniku do serwera. Ważną wspólną operacją wstępną, przed załadowaniem modułów, jest wpisanie swojego imienia i wieku, aby na jego podstawie skonfigurować trudność rozgrywki. Istotne jest także podanie mechaniki/reguł/zasad gry w postaci czytelnej instrukcji umieszczonej w widocznym miejscu.
 
 **2. Opis produktu i użytkownika**
 
@@ -23,6 +23,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 * czas rozgrywki powinien wynosić 1-5 minut
 
 **5. Podział prac**
+
 Krzysiek Burkat - saper, snake  
 Robert Bielas - memo, sudoku
 
