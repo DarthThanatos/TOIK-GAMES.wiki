@@ -29,12 +29,17 @@ Zasady rozgrywki: Dysponujemy talią M kart posiadających N różnych par symbo
 
 Poziom trudności zależy bezspośrednio od doboru liczb r i k (im większe tym trudniej), okresu początkowej fazy wglądu w układ kart (im krótszy tym trudniej) oraz stopnia skomplikowania graficznego symboli (im bardziej jednorodne/mniej rozróżnialne kolorystycznie i im podobniejsze kształtami, tym trudniejsze zapamiętywanie układu kart podczas początkowej fazy gdy wszystkie są odsłonięte). Propozycja doboru tych czynników w zależności od wieku jest następująca: 
 Wiek <=10: plansza 6x6, 25 sekund na zapamiętanie, proste symbole par o ogromnej wariancji kształtów i kolorów
+
 Wiek [11, 15]: plansza 8x8, 20 sekund na zapamiętanie, proste symbole par o ogromnej wariancji kształtów i tych samych kolorach
+
 Wiek [16, 20]: plansza 10x10, 15 sekund na zapamiętanie, proste symbole par o średniej wariancji kształtów i tych samych kolorach
+
 Wiek [21, 25]: plansza 12x12, 10 sekund na zapamiętanie,  symbole par o małej wariancji kształtów i tych samych kolorach
+
 Wiek >=26: plansza 14x14, 5 sekund na zapamiętanie, symbole par o minimalnej wariancji kształtów i tych samych kolorach
 
-Punkty liczymy wg wzoru: W = M/M', gdzie M to ilość kart, a M' to ilość dokonanych wyborów. Wg tego wzoru 1 pkt dostaje się po bezbłędnym kliknięciu w karty. Wynik spada proporcjonalnie do ilości złych kliknięć: mianownik podwyższamy o ilość złych wyborów x2, bo żeby wybrać parę, potrzeba dwóch kliknięć. Proszę zwrócić uwagę, że do podliczenia wyniku nie bierzemy pod uwagę ilości czasu poświęconego na rozwiązanie memo.
+
+Punkty liczymy wg wzoru: W = M/M', gdzie M to ilość kart w talii, a M' to ilość odsłonięć kart w rozgrywce. Wg tego wzoru 1 pkt dostaje się po bezbłędnym kliknięciu w karty. Wynik spada proporcjonalnie do ilości złych par: mianownik podwyższamy o ilość złych wyborów w parzystych krokach x2, bo żeby wybrać parę, potrzeba dwóch kliknięć. Proszę zwrócić uwagę, że do podliczenia wyniku nie bierzemy pod uwagę ilości czasu poświęconego na rozwiązanie memo.
 
 \-----------------------------------------------------------------------------------------------------
 
