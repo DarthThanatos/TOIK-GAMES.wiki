@@ -94,8 +94,11 @@ Wiek >=26: 40 znanych od początku cyfr
 
 Dla tego przypadku punkty liczymy według wzoru: W = (D - Z) / P jeśli D > Z, 0 w przeciwnym przypadku (bo nie obsługujemy ujemnych wyników),
 gdzie:
+
 D -> ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
+
 Z -> ilość wpisanych cyfr, które nie są dobrze wpisane
+
 P -> 81 - ilość znanych od początku cyfr (czyli puste kwadraty)
 
 Puste kwadraty nie mają wkładu do wyniku (albo wkładają zera - to i tak lepsze niż ujemne punkty za strzelanie).
