@@ -1,6 +1,6 @@
 **1. Opis problemu**
 
-Celem projektu jest zaimplementowanie system webowego do rozwiązywania zadań i problemów w czasie rzeczywistym. Celem naszego modułu jest implementacja 4 modułów dostarczających funkcjonalność wybranych gier logicznych. Zadaniem każdego modułu jest uruchomienie gry, umożliwienie rozgrywki i zwrócenie wyniku do serwera.
+Celem projektu jest zaimplementowanie system webowego do rozwiązywania zadań i problemów w czasie rzeczywistym. Celem naszego modułu jest implementacja 4 modułów dostarczających funkcjonalność wybranych gier logicznych/zręcznościowych. Zadaniem każdego modułu jest uruchomienie gry, umożliwienie rozgrywki i zwrócenie wyniku do serwera.
 
 **2. Opis produktu i użytkownika**
 
