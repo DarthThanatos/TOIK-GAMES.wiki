@@ -70,12 +70,33 @@ Sudoku - [opis](https://en.wikipedia.org/wiki/Sudoku)
 Zasady rozgrywki:
 Ustalmy liczbę N. Sudoku jest opartę o planszę N x N kwadratów większych, zbudowanych z NxN kwadratów mniejszych. Najczęściej N = 3, wtedy mamy do czynienia z "większym kwadratem" złożonych z 9 "mniejszych kwadratów" ("większych kwadratów" jest wtedy 3x3 = 9, zaś wszystkich mniejszych (3x3) x 3 x 3 = 81). W mniejsze kwadraty wpisujemy liczby od 1 do N^2 według następującej zasady: żadna z tych liczb nie może się powtórzyć ani w ramach jednej kolumny i wiersza "mniejszych kwadratów", ani w ramach "większego kwadratu" który jest zbudowany z "mniejszych kwadratów" (z tego wynika, że wiersze, kolumny i "większe kwadraty" składają się z jakiejś permutacji N^2 liczb wpisanych w "mniejsze kwadraty"). Kwadraty większe są ułożone w N wierszach złożonych z N kolumn, podobnie ma się z "mniejszymi" kwadratami, z których zbudowane są te "większe". 
 
-Dla N = 3, aby sudoku dało się je rozwiązać w jednoznaczny sposób, należy wypełnić je co najmniej 17 cyframi - dla mniejszej ilości cyfr rozwiązanie na pewno nie jest jednoznaczne. Nawet dla 17 cyfr nie ma gwarancji jednoznaczności. Wtedy propozycja poziomu trudności jest następująca: uzależniamy go od ilości wpisanych od samego początku cyfr na planszy. Wtedy rozgrywka jest tym prostsza, im mniej niewiadomych jest w planszy (więcej wpisanych i znancyh cyfr).
+Dla N = 3, aby sudoku dało się je rozwiązać w jednoznaczny sposób, należy wypełnić je co najmniej 17 cyframi - dla mniejszej ilości cyfr rozwiązanie na pewno nie jest jednoznaczne. Nawet dla 17 cyfr nie ma gwarancji jednoznaczności. Wtedy propozycja poziomu trudności jest następująca: uzależniamy go od ilości wpisanych od samego początku cyfr na planszy. Wtedy rozgrywka jest tym prostsza, im mniej niewiadomych jest w planszy (więcej wpisanych i znancyh cyfr). 
+
+W grę można bawić się aż do wypełnienia całej planszy poprawną konfiguracją cyfr (taka sytuacja jest wykrywana automatycznie i powoduje natychmiastowe zwycięstwo z wynikiem 1 pkt), albo poprzez przycisk "pasuję", wtedy gra jest przerywana i liczony jest wynik, który będzie niestety mniejszy niż 1 pkt.
+
+Cały algorytm modułu przebiega następująco: 
+1. Wygeneruj losową, pełną planszę sudoku dla N = 3. Utwórz jej kopię i trzymaj w pamięci. 
+2. W zależności od wieku usuń P losowych liczb z oryginalnej planszy (P oznacza to samo co we wzorze poniżej). Reszta cyfr jest dobrze znana i niemodyfikowalna przez użytkownika.
+3. Kontroluj po każdej wpisanej cyfrze czy układ użytkownika zgadza sięz wygenerowanym na początku rozwiązaniem - jeśli tak to zakończ, pogratuluj, wyślij 1 pkt do serwera.
+4. Kontroluj, czy użytkownik nie kliknął w przycisk "pasuj", jeśli tak to zakończ, pociesz go, i wylicz punkty według wzoru poniżej i wyślij je do serwera.
+ 
+Proponujemy taką konfigurację poziomów trudności rozgrywki:
+
+Wiek <=10: 70 znanych od początku cyfr
+
+Wiek [11, 15]:  65 znanych od początku cyfr
+
+Wiek [16, 20]: 50 znanych od początku cyfr
+
+Wiek [21, 25]: 45 znanych od początku cyfr
+
+Wiek >=26: 40 znanych od początku cyfr 
 
 Dla tego przypadku punkty liczymy według wzoru: W = (D - Z) / P jeśli D > Z, 0 w przeciwnym przypadku (bo nie obsługujemy ujemnych wyników),
 gdzie:
-D - ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
-Z - ilość wpisanych cyfr, które nie są dobrze wpisane
+D -> ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
+Z -> ilość wpisanych cyfr, które nie są dobrze wpisane
+P -> 81 - ilość znanych od początku cyfr (czyli puste kwadraty)
 
 Puste kwadraty nie mają wkładu do wyniku (albo wkładają zera - to i tak lepsze niż ujemne punkty za strzelanie).
 
