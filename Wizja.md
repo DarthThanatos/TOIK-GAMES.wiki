@@ -97,7 +97,7 @@ gdzie:
 
 D -> ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
 
-Z -> ilość wpisanych cyfr, które nie są dobrze wpisane
+Z -> ilość cyfr, które nie są dobrze wpisane
 
 P -> 81 - ilość znanych od początku cyfr (czyli puste kwadraty)
 
