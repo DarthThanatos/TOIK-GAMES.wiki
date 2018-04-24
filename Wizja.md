@@ -25,7 +25,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 
 Memo - [opis](https://en.wikipedia.org/wiki/Concentration_(game))
 
-Zasady rozgrywki:
+Zasady rozgrywki: Dysponujemy talią M kart posiadających N par symboli (M = 2N). System Wybiera liczby k (reprezntującą ilość kolumn) i r (reprezentującą liczbę rzędów) takie, że M = kr. Każdą z M kart układamy w jednym z r rzędów, w każdym rzędzie znajduje się k kart ułożonych spodem do góry w sposób nie ujawniający symbolu znajdującego się na przodzie karty. Symbol ten można odkryć tylko klikając na danej karcie. Aby wygrać, gracz musi dokonać PARZYSTEJ ilości kliknięć na kartach M' >= M w następującej sekwencji: każde nieparzyste w sekwencji kliknięcie na karcie odkrywa symbol karty. Poprawnym następnym (już parzystym) kliknięciem jest takie, które odsłania kartę (gracz może wybrać jedynie którąś z do tej pory nieodkrytych kart) o symbolu identycznym jak wybraną w kroku bezpośrednio poprzedzającym. Zadaniem gracza jest odsłonić wszystkie N par znajujących się w talii.    
 
 \-----------------------------------------------------------------------------------------------------
 
