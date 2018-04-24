@@ -92,7 +92,7 @@ Wiek [21, 25]: 45 znanych od początku cyfr
 
 Wiek >=26: 40 znanych od początku cyfr 
 
-Dla tego przypadku punkty liczymy według wzoru: W = (D - Z) / P jeśli D > Z, 0 w przeciwnym przypadku (bo nie obsługujemy ujemnych wyników),
+Dla tego przypadku (tzn. N = 3) punkty liczymy według wzoru: W = (D - Z) / P jeśli D > Z, 0 w przeciwnym przypadku (bo nie obsługujemy ujemnych wyników),
 gdzie:
 
 D -> ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
