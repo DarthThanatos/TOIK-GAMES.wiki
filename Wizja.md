@@ -68,4 +68,15 @@ Zasady rozgrywki:
 Sudoku - [opis](https://en.wikipedia.org/wiki/Sudoku)
 
 Zasady rozgrywki:
-Ustalmy liczbę N. Sudoku jest opartę o planszę N x N kwadratów większych, zbudowanych z NxN kwadratów mniejszych. Najczęściej N = 3, wtedy mamy do czynienia z "większym kwadratem" złożonych z 9 "mniejszych kwadratów" ("większych kwadratów" jest wtedy 3x3 = 9, zaś wszystkich mniejszych (3x3) x 3 x 3 = 81). W mniejsze kwadraty wpisujemy liczby od 1 do N^2 według następującej zasady: żadna z tych liczb nie może się powtórzyć ani w ramach jednej kolumny i wiersza "mniejszych kwadratów", ani w ramach "większego kwadratu" który jest zbudowany z "mniejszych kwadratów" (z tego wynika, że wiersze, kolumny i "większe kwadraty" składają się z jakiejś permutacji N^2 liczb wpisanych w "mniejsze kwadraty"). 
+Ustalmy liczbę N. Sudoku jest opartę o planszę N x N kwadratów większych, zbudowanych z NxN kwadratów mniejszych. Najczęściej N = 3, wtedy mamy do czynienia z "większym kwadratem" złożonych z 9 "mniejszych kwadratów" ("większych kwadratów" jest wtedy 3x3 = 9, zaś wszystkich mniejszych (3x3) x 3 x 3 = 81). W mniejsze kwadraty wpisujemy liczby od 1 do N^2 według następującej zasady: żadna z tych liczb nie może się powtórzyć ani w ramach jednej kolumny i wiersza "mniejszych kwadratów", ani w ramach "większego kwadratu" który jest zbudowany z "mniejszych kwadratów" (z tego wynika, że wiersze, kolumny i "większe kwadraty" składają się z jakiejś permutacji N^2 liczb wpisanych w "mniejsze kwadraty"). Kwadraty większe są ułożone w N wierszach złożonych z N kolumn, podobnie ma się z "mniejszymi" kwadratami, z których zbudowane są te "większe". 
+
+Dla N = 3, aby sudoku dało się je rozwiązać w jednoznaczny sposób, należy wypełnić je co najmniej 17 cyframi - dla mniejszej ilości cyfr rozwiązanie na pewno nie jest jednoznaczne. Nawet dla 17 cyfr nie ma gwarancji jednoznaczności. Wtedy propozycja poziomu trudności jest następująca: uzależniamy go od ilości wpisanych od samego początku cyfr na planszy. Wtedy rozgrywka jest tym prostsza, im mniej niewiadomych jest w planszy (więcej wpisanych i znancyh cyfr).
+
+Dla tego przypadku punkty liczymy według wzoru: W = (D - Z) / P jeśli D > Z, 0 w przeciwnym przypadku (bo nie obsługujemy ujemnych wyników),
+gdzie:
+D - ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
+Z - ilość wpisanych cyfr, które nie są dobrze wpisane
+
+Puste kwadraty nie mają wkładu do wyniku (albo wkładają zera - to i tak lepsze niż ujemne punkty za strzelanie).
+
+Na marginesie - można też przemyśleć wariant, gdy N = 2, albo zrobić warianty takie jak w ME:Andromeda (http://www.ign.com/wikis/mass-effect-andromeda/Remnant_Decryption_Puzzle_Solutions - w tym niekoniecznie tylko te "grzeczne" kwadraty, ale też przykładowo grupy symboli w kształcie krzyża - ALE TO TYLKO PROPOZYCJA, NIE MUSIMY TEGO ROBIĆ KONIECZNIE).   
