@@ -43,7 +43,7 @@ Wiek >=26: plansza 10x6 => 30 par, 5 sekund na zapamiętanie, symbole par o mini
 
 Punkty liczymy wg wzoru: W = M/M', gdzie M to ilość kart w talii, a M' to ilość odsłonięć kart w rozgrywce. Wg tego wzoru 1 pkt dostaje się po bezbłędnym kliknięciu w karty. Wynik spada proporcjonalnie do ilości złych par: mianownik podwyższamy o ilość złych wyborów w parzystych krokach x2, bo żeby wybrać parę, potrzeba dwóch kliknięć. Proszę zwrócić uwagę, że do podliczenia wyniku nie bierzemy pod uwagę ilości czasu poświęconego na rozwiązanie memo. 
 
-UWaga - podane liczby mogą się zmienić, gdyż są podane dla ustalenia uwagi, a ich wartości są szczegółem implementacyjnym i będą dostosowywane doświadczalnie w trakcie implementacji. Niezmienny jest natomiast sam opis rozwiązania konfiguracji poziomu trudności w tym komponencie. 
+UWAGA- podane liczby mogą się zmienić, gdyż są podane dla ustalenia uwagi, a ich wartości są szczegółem implementacyjnym i będą dostosowywane doświadczalnie w trakcie implementacji. Niezmienny jest natomiast sam opis rozwiązania konfiguracji poziomu trudności w tym komponencie. 
 
 \-----------------------------------------------------------------------------------------------------
 
