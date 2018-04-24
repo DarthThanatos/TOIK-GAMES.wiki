@@ -19,7 +19,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 * styl i motyw interfejsu zgodny z interfejsem serwera
 * brak zależności w internecie w przypadku korzystania z gotowych komponentów graficznych/js dostępnych w sieci
 * zastosowana technologia - **todo**
-* czas rozgrywki powinien wynosić 1-3 minut
+* czas rozgrywki powinien wynosić 1-5 minut
 
 **5. Opis i zasady gier**
 
@@ -29,11 +29,17 @@ Zasady rozgrywki:
 
 Saper - [opis](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
 
-Zasady rozgrywki:
+Zasady rozgrywki: Gra kończy się w chwili poprawnego rozwiązania planszy lub gdy gracz przegra poprzez odkrycie pola na której jest mina. Wynik końcowy jest przeliczany proporcjonalnie do ilości pól które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Rozwiązanie częściowe w ilości 50 pól skutkuje otrzymaniem 50/(10x10) = 0.5 punktu. Poziom trudności dla danego przedziału wiekowego wygląda następująco:
+
+Wiek <=10: plansza 8x8, 10 min
+Wiek [11, 15]: plansza 9x9, 14 min
+Wiek [16, 20]: plansza 10x10, 18 min
+Wiek [21, 25]: plansza 11x11, 22 min
+Wiek >=26: plansza 12x12, 25 min
 
 Snake - [opis](https://en.wikipedia.org/wiki/Snake_(video_game_genre))
 
-Zasady rozgrywki:
+Zasady rozgrywki: 
 
 Sudoku - [opis](https://en.wikipedia.org/wiki/Sudoku)
 
