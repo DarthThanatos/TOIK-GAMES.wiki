@@ -33,11 +33,12 @@ Saper - [przykład](http://minesweeperonline.com/)
 
 Zasady rozgrywki: Gra polega na odkrywaniu na planszy poszczególnych pól w taki sposób, aby nie natrafić na minę. Na każdym z odkrytych pól napisana jest liczba min, które bezpośrednio stykają się z danym polem (od zera do ośmiu). Jeśli oznaczymy dane pole flagą, jest ono zabezpieczone przed odsłonięciem, dzięki czemu przez przypadek nie odsłonimy miny. Gracz wygrywa jeśli poprawnie odsłoni lub oznaczy wszystkie pola. W przypadku odsłonięcia pola z miną, gracz przegrywa. W obu sytuacjach (wygranej i przegranej) gra kończy się i końcowy rezultat jest zwracany do serwera. Wynik końcowy jest obliczany proporcjonalnie do ilości pól, które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Rozwiązanie częściowe w ilości na przykład 50 pól skutkuje otrzymaniem 50/(10x10) = 0.5 punktu.  Wstępny poziom trudności dla danego przedziału wiekowego wygląda następująco:
 
-Wiek <=10: plansza 8x8, 10 min  
-Wiek [11, 15]: plansza 9x9, 14 min  
-Wiek [16, 20]: plansza 10x10, 18 min  
-Wiek [21, 25]: plansza 11x11, 22 min  
-Wiek >=26: plansza 12x12, 25 min
+Wiek <=9: plansza 9x5, 7 min  
+Wiek [10, 12]: plansza 10x6, 10 min 
+Wiek [13, 15]: plansza 11x7, 13 min  
+Wiek [16, 18]: plansza 12x8, 16 min  
+Wiek [19, 25]: plansza 13x9, 19 min  
+Wiek >=26: plansza 14x10, 22 miny
 
 \-----------------------------------------------------------------------------------------------------
 
@@ -45,11 +46,12 @@ Snake - [przykład](https://playsnake.org/)
 
 Zasady rozgrywki: W grze gracz kontroluje węża, który porusza się po obramowanej planszy zbierając jedzenie, próbując nie uderzyć własną głową o ściany otaczające planszę gry, a także o część własnego ciała. Kiedy wąż zje kawałek jedzenia, jego ogon robi się coraz dłuższy, co utrudnia grę. Gracz kontroluje kierunek ruchu węża za pomocą klawiszy strzałek (góra, dół, lewo, prawo). Gracz nie może zatrzymać węża, gdy gra jest w toku. W przypadku zetknięcia węża ze ścianą lub własnym ciałem węża, gracz przegrywa. Wygrana następuje w przypadku osiągnięcia pewnej odgórnie ustalonej długości węża. Wynik końcowy jest przeliczany proporcjonalnie do osiągniętej długości węża. Przykładowo dla ustalonego limitu długości węża wynoszącego 30 kratek, osiągnięcie tej długości skutkuje otrzymaniem 1 punktu. Niepełna długość wynosząca przykładowo 15 kratek skutkuje otrzymaniem 15/30 = 0.5 punktu. Wielkość mapy będzie stała dla wszystkich poziomów, za to może się różnić prędkość węża. Być może dodatkową trudnością będą przeszkody na planszy.  Wstępny poziom trudności dla danego przedziału wiekowego wygląda następująco:
 
-Wiek <=10: prędkość węża 4 kratki/s  
-Wiek [11, 15]: prędkość węża 5 kratek/s  
-Wiek [16, 20]: prędkość węża 6 kratek/s  
-Wiek [21, 25]: prędkość węża 7 kratek/s  
-Wiek >=26: prędkość węża 8 kratek/s
+Wiek <=9: prędkość węża 3 kratki/s  
+Wiek [10, 12]: prędkość węża 4 kratki/s  
+Wiek [13, 15]: prędkość węża 5 kratek/s  
+Wiek [16, 18]: prędkość węża 6 kratek/s  
+Wiek [19, 24]: prędkość węża 7 kratek/s  
+Wiek >=25: prędkość węża 8 kratek/s  
 
 \-----------------------------------------------------------------------------------------------------
 
