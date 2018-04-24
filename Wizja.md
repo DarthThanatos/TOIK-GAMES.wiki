@@ -99,7 +99,7 @@ D -> ilość dobrze wypełnionych cyfr (bez tych danych na wstępie)
 
 Z -> ilość cyfr, które nie są dobrze wpisane
 
-P -> 81 - ilość znanych od początku cyfr (czyli puste kwadraty)
+P -> 81 - ilość znanych od początku cyfr (czyli P oznacza ilość pustych kwadratów)
 
 Puste kwadraty nie mają wkładu do wyniku (albo wkładają zera - to i tak lepsze niż ujemne punkty za strzelanie).
 
