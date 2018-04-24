@@ -24,7 +24,31 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 
 **5. Opis i zasady gier**
 
-Memo - [opis](https://en.wikipedia.org/wiki/Concentration_(game))
+Saper - [przykład z sieci](http://minesweeperonline.com/)
+
+Zasady rozgrywki: Gra polega na odkrywaniu na planszy poszczególnych pól w taki sposób, aby nie natrafić na minę. Na każdym z odkrytych pól napisana jest liczba min, które bezpośrednio stykają się z danym polem (od zera do ośmiu). Jeśli oznaczymy dane pole flagą, jest ono zabezpieczone przed odsłonięciem, dzięki czemu przez przypadek nie odsłonimy miny. Gracz wygrywa jeśli poprawnie odsłoni lub oznaczy wszystkie pola. W przypadku odsłonięcia pola z miną, gracz przegrywa. W obu sytuacjach gra kończy się. Wynik końcowy jest przeliczany proporcjonalnie do ilości pól które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Rozwiązanie częściowe w ilości na przykład 50 pól skutkuje otrzymaniem 50/(10x10) = 0.5 punktu. Wstępny poziom trudności dla danego przedziału wiekowego wygląda następująco:
+
+Wiek <=10: plansza 8x8, 10 min  
+Wiek [11, 15]: plansza 9x9, 14 min  
+Wiek [16, 20]: plansza 10x10, 18 min  
+Wiek [21, 25]: plansza 11x11, 22 min  
+Wiek >=26: plansza 12x12, 25 min
+
+\-----------------------------------------------------------------------------------------------------
+
+Snake - [przykład z sieci](https://playsnake.org/)
+
+Zasady rozgrywki: W grze gracz kontroluje węża, który porusza się po obramowanej planszy zbierając jedzenie, próbując nie uderzyć własną głową o ściany otaczające planszę gry, a także o część własnego ciała. Kiedy wąż zje kawałek jedzenia, jego ogon robi się coraz dłuższy, co utrudnia grę. Gracz kontroluje kierunek ruchu węża za pomocą klawiszy strzałek (góra, dół, lewo, prawo). Gracz nie może zatrzymać węża, gdy gra jest w toku. W przypadku zetknięcia węża ze ścianą lub własnym ciałem węża, gracz przegrywa. Wygrana następuje w przypadku osiągnięcia pewnej odgórnie ustalonej długości węża. Wynik końcowy jest przeliczany proporcjonalnie do osiągniętej długości węża. Przykładowo dla ustalonego limitu długości węża wynoszącego 30 kratek, osiągnięcie tej długości skutkuje otrzymaniem 1 punktu. Niepełna długość wynosząca przykładowo 15 kratek skutkuje otrzymaniem 15/30 = 0.5 punktu. Wielkość mapy będzie stała dla wszystkich poziomów, za to może się różnić prędkość węża. Wstępny poziom trudności dla danego przedziału wiekowego wygląda następująco:
+
+Wiek <=10: prędkość węża 4 kratki/s
+Wiek [11, 15]: prędkość węża 5 kratek/s
+Wiek [16, 20]: prędkość węża 6 kratek/s
+Wiek [21, 25]: prędkość węża 7 kratek/s
+Wiek >=26: prędkość węża 8 kratek/s
+
+\-----------------------------------------------------------------------------------------------------
+
+Memo - [opis z wikipedii](https://en.wikipedia.org/wiki/Concentration_(game))
 
 Zasady rozgrywki: Dysponujemy talią M kart posiadających N różnych par symboli (M = 2N). System wybiera liczby k (reprezntującą ilość kolumn) i r (reprezentującą liczbę rzędów) takie, że M = kr (zasady wybrania tych liczb poniżej). System dobiera N symboli i dla każdego symbolu utożsamia z nim losowo dwie karty, które do tej pory jeszcze nie zostały utożsamione z żadnym symbolem. Każdą z M kart układamy w jednym z r rzędów, w każdym rzędzie znajduje się k kart ułożonych spodem do góry w sposób nie ujawniający symbolu znajdującego się na przodzie karty. Symbol ten można odkryć tylko klikając na danej karcie. Po tej fazie graczowi przez pewien okres czasu jest prezentowany układ kart, by mógł zapamiętać z niego jak najwięcej. Po tym czasie system zakrywa je z powrotem spodem do góry i zaczyna się właściwa gra. Aby wygrać, gracz musi dokonać PARZYSTEJ ilości wyboru kart M' >= M w następującej sekwencji: każdy nieparzysty w sekwencji wybór karty odkrywa jej symbol. Poprawnym następnym (już parzystym) wyborem jest taki, który odsłania kartę (gracz może wybrać jedynie którąś z do tej pory nieodkrytych kart) o symbolu identycznym jak wybraną w kroku bezpośrednio poprzedzającym. Niepoprawnym następnym wyborem jest to, które odsłania kartę o symbolu innym niż ten, który posiada karta odkryta w kroku bezpośrednio poprzedzającym. W przypadku poprawnego wybrania karty w kroku parzystym obie karty pozostają odkryte i od tej pory widać ich symbole już do końca danej rozgrywki - nie da się ich już ponownie wybrać w kolejnych krokach. W przypadku niepoprawnego wyboru w kroku parzystym zarówno ta karta jak i karta wybrana w kroku bezpośrednio poprzedzającym są zakrywane (uwaga - tylko te, reszta poprawnych wyborów kart jest wciąż odkryta jak napisano powyżej).  Zadaniem gracza jest odsłonić wszystkie N par znajujących się w talii. 
 
@@ -47,25 +71,7 @@ UWAGA - podane liczby mogą się zmienić, gdyż są podane dla ustalenia uwagi,
 
 \-----------------------------------------------------------------------------------------------------
 
-Saper - [opis](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
-
-Zasady rozgrywki: Gra kończy się w chwili poprawnego rozwiązania planszy lub gdy gracz przegra poprzez odkrycie pola na której jest mina. Wynik końcowy jest przeliczany proporcjonalnie do ilości pól które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Rozwiązanie częściowe w ilości 50 pól skutkuje otrzymaniem 50/(10x10) = 0.5 punktu. Poziom trudności dla danego przedziału wiekowego wygląda następująco:
-
-Wiek <=10: plansza 8x8, 10 min  
-Wiek [11, 15]: plansza 9x9, 14 min  
-Wiek [16, 20]: plansza 10x10, 18 min  
-Wiek [21, 25]: plansza 11x11, 22 min  
-Wiek >=26: plansza 12x12, 25 min
-
-\-----------------------------------------------------------------------------------------------------
-
-Snake - [opis](https://en.wikipedia.org/wiki/Snake_(video_game_genre))
-
-Zasady rozgrywki: 
-
-\-----------------------------------------------------------------------------------------------------
-
-Sudoku - [opis](https://en.wikipedia.org/wiki/Sudoku)
+Sudoku - [opis z wikipedii](https://en.wikipedia.org/wiki/Sudoku)
 
 Zasady rozgrywki:
 Ustalmy liczbę N. Sudoku jest opartę o planszę N x N kwadratów większych, zbudowanych z NxN kwadratów mniejszych. Najczęściej N = 3, wtedy mamy do czynienia z "większym kwadratem" złożonych z 9 "mniejszych kwadratów" ("większych kwadratów" jest wtedy 3x3 = 9, zaś wszystkich mniejszych (3x3) x 3 x 3 = 81). W mniejsze kwadraty wpisujemy liczby od 1 do N^2 według następującej zasady: żadna z tych liczb nie może się powtórzyć ani w ramach jednej kolumny i wiersza "mniejszych kwadratów", ani w ramach "większego kwadratu" który jest zbudowany z "mniejszych kwadratów" (z tego wynika, że wiersze, kolumny i "większe kwadraty" składają się z jakiejś permutacji N^2 liczb wpisanych w "mniejsze kwadraty"). Kwadraty większe są ułożone w N wierszach złożonych z N kolumn, podobnie ma się z "mniejszymi" kwadratami, z których zbudowane są te "większe". 
