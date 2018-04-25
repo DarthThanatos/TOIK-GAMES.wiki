@@ -19,7 +19,7 @@ Funkcjonalności modułów używać będą gracze, biorący udział w rozgrywce.
 * dostosowanie trudności do wieku gracza
 * styl i motyw interfejsu zgodny z interfejsem serwera
 * brak zależności w internecie w przypadku korzystania z gotowych komponentów graficznych/js dostępnych w sieci
-* zastosowana technologia - **todo**
+* zastosowana technologia - prawdopodobnie JavaScript, Angular, Java
 * czas rozgrywki powinien wynosić 1-5 minut
 
 **5. Podział prac**
