@@ -50,8 +50,8 @@ Wiek <=9: prędkość węża 3 kratki/s
 Wiek [10, 12]: prędkość węża 4 kratki/s  
 Wiek [13, 15]: prędkość węża 5 kratek/s  
 Wiek [16, 18]: prędkość węża 6 kratek/s  
-Wiek [19, 24]: prędkość węża 7 kratek/s  
-Wiek >=25: prędkość węża 8 kratek/s  
+Wiek [19, 25]: prędkość węża 7 kratek/s  
+Wiek >=26: prędkość węża 8 kratek/s  
 
 \-----------------------------------------------------------------------------------------------------
 
