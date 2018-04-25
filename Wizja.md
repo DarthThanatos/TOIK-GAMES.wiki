@@ -46,12 +46,12 @@ Snake - [przykład](https://playsnake.org/)
 
 Zasady rozgrywki: W grze gracz kontroluje węża, który porusza się po obramowanej planszy zbierając jedzenie, próbując nie uderzyć własną głową o ściany otaczające planszę gry, a także o część własnego ciała. Kiedy wąż zje kawałek jedzenia, jego ogon robi się coraz dłuższy, co utrudnia grę. Gracz kontroluje kierunek ruchu węża za pomocą klawiszy strzałek (góra, dół, lewo, prawo). Gracz nie może zatrzymać węża, gdy gra jest w toku. W przypadku zetknięcia węża ze ścianą lub własnym ciałem węża, gracz przegrywa. Wygrana następuje w przypadku osiągnięcia pewnej odgórnie ustalonej długości węża. Wynik końcowy jest przeliczany proporcjonalnie do osiągniętej długości węża. Przykładowo dla ustalonego limitu długości węża wynoszącego 30 kratek, osiągnięcie tej długości skutkuje otrzymaniem 1 punktu. Niepełna długość wynosząca przykładowo 15 kratek skutkuje otrzymaniem 15/30 = 0.5 punktu. Wielkość mapy będzie stała dla wszystkich poziomów, za to może się różnić prędkość węża. Być może dodatkową trudnością będą przeszkody na planszy.  Wstępny poziom trudności dla danego przedziału wiekowego wygląda następująco:
 
-Wiek <=9: prędkość węża 3 kratki/s  
-Wiek [10, 12]: prędkość węża 4 kratki/s  
-Wiek [13, 15]: prędkość węża 5 kratek/s  
-Wiek [16, 18]: prędkość węża 6 kratek/s  
-Wiek [19, 25]: prędkość węża 7 kratek/s  
-Wiek >=26: prędkość węża 8 kratek/s  
+Wiek <=9: prędkość węża 2 kratki/s  
+Wiek [10, 12]: prędkość węża 2.5 kratki/s  
+Wiek [13, 15]: prędkość węża 3 kratek/s  
+Wiek [16, 18]: prędkość węża 4 kratek/s  
+Wiek [19, 25]: prędkość węża 5 kratek/s  
+Wiek >=26: prędkość węża 6 kratek/s  
 
 \-----------------------------------------------------------------------------------------------------
 
