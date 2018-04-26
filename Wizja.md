@@ -43,7 +43,7 @@ Snake - [przykład](https://playsnake.org/)
 
 Zasady rozgrywki: W grze gracz kontroluje węża, który porusza się po obramowanej planszy zbierając jedzenie, próbując nie uderzyć własną głową o ściany otaczające planszę gry, a także o część własnego ciała. Kiedy wąż zje kawałek jedzenia, jego ogon robi się coraz dłuższy, co utrudnia grę. Gracz kontroluje kierunek ruchu węża za pomocą klawiszy strzałek (góra, dół, lewo, prawo). Gracz nie może zatrzymać węża, gdy gra jest w toku. W przypadku zetknięcia węża ze ścianą lub własnym ciałem węża, gracz przegrywa. Wygrana następuje w przypadku osiągnięcia pewnej odgórnie ustalonej długości węża. Wynik końcowy jest przeliczany proporcjonalnie do osiągniętej długości węża. Przykładowo dla ustalonego limitu długości węża wynoszącego 30 kratek, osiągnięcie tej długości skutkuje otrzymaniem 1 punktu. Niepełna długość wynosząca przykładowo 15 kratek skutkuje otrzymaniem 15/30 = 0.5 punktu. Wielkość mapy będzie stała dla wszystkich poziomów, za to może się różnić prędkość węża. Wstępny poziom trudności dla danego wieku wygląda następująco:
 
-Prędkość węża = wiek / 5 kratek na/s
+Prędkość węża = wiek / 5 kratek na/s  
 Minimalna prędkość wynosi 2 kratki/s, maksymalna 6 kratek/s.
 
 \-----------------------------------------------------------------------------------------------------
