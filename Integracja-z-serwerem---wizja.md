@@ -75,13 +75,11 @@ Zauważmy, że konfiguracja składa się z dwóch części: części opisującej
 Teraz jednak skupmy się na opisie znaczenia opcji konfigurowalnych w pliku manifestu.
 
 ## Znaczenie opcji w manifest.json
-*"game-name" - oznacza nazwę komponentu, która w domyśle powinna być unikalna w systemie, i być związana z nazwą gry
-*"main-adapter-dir" - oznacza ścieżkę względną do katalogu, w którym znajduję się plik adaptera, zaczynając od katalogu głównego komponentu
-*"main-adapter-file" - oznacza nazwę pliku adaptera
-*"main-html-dir" - oznacza ścieżkę względną do katalogu, w którym znajduje się główny(startowy) plik html komponentu (widok), zaczynając od 
-
-katalogu głównego komponentu
-	"main-html-file" - oznacza główny(startowy) plik html komponentu (zazwyczaj index.html, ale pozwalamy to konfigurować, żeby uzyskać mniejsze sprzężenie)
+* "game-name" - oznacza nazwę komponentu, która w domyśle powinna być unikalna w systemie, i być związana z nazwą gry
+* "main-adapter-dir" - oznacza ścieżkę względną do katalogu, w którym znajduję się plik adaptera, zaczynając od katalogu głównego komponentu
+* "main-adapter-file" - oznacza nazwę pliku adaptera
+* "main-html-dir" - oznacza ścieżkę względną do katalogu, w którym znajduje się główny(startowy) plik html komponentu (widok), zaczynając od katalogu głównego komponentu
+* "main-html-file" - oznacza główny(startowy) plik html komponentu (zazwyczaj index.html, ale pozwalamy to konfigurować, żeby uzyskać mniejsze sprzężenie)
 
 ## Interfejs adaptera
 Opis interfejsu adaptera znajduje się pod kluczem "main-adapter-interface", i składa się głównie z sygnatur metod interfejsu, które adapter implementuje. Sygnatura metody składa się z jej nazwy (pod kluczem "funName") i listy argumentów(jsonarray pod kluczem "args"). Każdy argument w liście posiada swój typ (string, int lub json pod kluczem "type") i opcjonalną nazwę (pod kluczem "name"). 
