@@ -91,7 +91,7 @@ Zwróćmy uwagę na to, że nazwy implementacji setterów i funkcji startowej w 
 Obecnie zakładamy, że po ukończeniu rozgrywki, komponent liczy punkty uzyskane za rozgrywkę, i wywołuje funkcję sendScoreAndReturnControl(score). Funkcja ta wysyła punkty na konto użytkownika o ustawionym w setterze imieniu, znajdujące się w pokoju o ustawionej w setterze nazwie. Następnie zwraca kontrolę do klienta, który prosi serwer o wylosowanie kolejnej rozgrywki, i postępuje w podobny sposób (wywołuje setery, odpala setup-fun). Sposób uzyskania danych od użytkownika przez klienta znajduje się poza zakresem tej wiki - jednak zdefiniowanie różnych setterów dla różnych parametrów (zamiast np. wywoływać jedną funkcję setup-fun ze wszystkimi parametrami) bierze pod uwagę ew. implementację, w której pobiera się dane od użytkownika stopniowo w kolejnych formularzach. Pamiętajmy, priorytetem jest maksymalna elastyczność.  
 
 ## Atrapa klienta
-Na potrzeby testowania adapterów utworzono atrapę klienta. Pełny kod atrapy znajduje się w plikach client.html i (w szczególności) w client.js.
+Na potrzeby testowania adapterów utworzono atrapę klienta. Aby zadziałała, należy uruchomić serwer http na localhost. Pełny kod atrapy znajduje się w plikach client.html i (w szczególności) w client.js. 
 Warto jednak zwrócić uwagę na to, jak klient może odwołać się do metody adaptera skonfigurowanej w manifeście (który jest tekstem). Przypuśćmy, że chcemy wywołać implementację set-room mając sparsowany json manifestu. Kod wygląda wtedy następująco: 
 
 	function setRoom(parsedManifest, room){
@@ -103,3 +103,5 @@ Warto jednak zwrócić uwagę na to, jak klient może odwołać się do metody a
 		var evaluationTxt = funName + "(" + arg + ")";
 		eval(evaluationTxt);
 	}
+
+Atrapa nie korzysta z żadnych endpointów, jedynie mockuje rezultaty otrzymywane w wersji produkcyjnej od prawdziwego serwera. W naszej propozycji klienta to on odpowiada za wylosowanie gry i zainicjalizowaniu jej we współpraccy z adapterem. To jest prawdziwe zawsze dla pierwszego odpalenia klienta w przeglądarce przez użytkownika (kiedy nie znamy jeszcze jego imienia, wieku i nazwy pokoju), jednak należy omówić co ma się dziać w późniejszych cyklach - czy kontrola ma być zwracana do klienta (jak to robimy w naszej atrapie), czy losowanie ma być wbudowane w adapter i następować po wywołaniu sendScoreAndReturnControl(score).
