@@ -1,13 +1,13 @@
-#Wizja integracji z serwerem i klientem dla gier: memo i sudoku.
+# Wizja integracji z serwerem i klientem dla gier: memo i sudoku.
 
-##Wstęp
+## Wstęp
 Komponenty zostaną dostarczone w postaci folderu z plikami .js, .css, .html w odpowiednich podfolderach.
 Zakładamy, że nawet jeśli folder skompresujemy i wyślemy jego skompresowane archiwum, to administratorzy serwera go rozpakują i włożą do odpowiedniego repozytorium/folderu, w którym będą składowane komponenty gier (jako jednorazowa operacja, brak automatyzacji rozpakowania nie powinno sprawić problemów).
 
 W katalogu głównym komponentu znajduje się plik manifest.json. 
 Istnienie pliku manifest.json w katalogu jest oznaką, że pliki składowane w tym folderze są częściami komponentu.
 
-##Przykładowa konfiguracja
+## Przykładowa konfiguracja
 Przykładowa konfiguracja komponentu w pliku manifest.json w katalogu angular_sudoku-gh-pages:
 
 	{
@@ -74,23 +74,23 @@ Zauważmy, że konfiguracja składa się z dwóch części: części opisującej
 
 Teraz jednak skupmy się na opisie znaczenia opcji konfigurowalnych w pliku manifestu.
 
-##Znaczenie opcji w manifest.json
+## Znaczenie opcji w manifest.json
 	"game-name" - oznacza nazwę komponentu, która w domyśle powinna być unikalna w systemie, i być związana z nazwą gry
 	"main-adapter-dir" - oznacza ścieżkę względną do katalogu, w którym znajduję się plik adaptera, zaczynając od katalogu głównego komponentu
 	"main-adapter-file" - oznacza nazwę pliku adaptera
 	"main-html-dir" - oznacza ścieżkę względną do katalogu, w którym znajduje się główny(startowy) plik html komponentu (widok), zaczynając od katalogu głównego komponentu
 	"main-html-file" - oznacza główny(startowy) plik html komponentu (zazwyczaj index.html, ale pozwalamy to konfigurować, żeby uzyskać mniejsze sprzężenie)
 
-##Interfejs adaptera
+## Interfejs adaptera
 Opis interfejsu adaptera znajduje się pod kluczem "main-adapter-interface", i składa się głównie z sygnatur metod interfejsu, które adapter implementuje. Sygnatura metody składa się z jej nazwy (pod kluczem "funName") i listy argumentów(jsonarray pod kluczem "args"). Każdy argument w liście posiada swój typ (string, int lub json pod kluczem "type") i opcjonalną nazwę (pod kluczem "name"). 
 Zakładamy 4 metody, które muszą być obowiązkowo umieszczone w fasadzie interfejsu i zaimplementowane przez adapter, ze względu na specyfikę projektu. Przede wszystkim komponent musi znać nazwę pokoju, w którym toczy się rozgrywka (oczywiste), musi też znać nazwę gracza (by odsyłać wyniki na poprawne konto) i jego wiek (aby dostosować na podstawie tego poziom trudności). Ustawienie tych parametrów odbywa się poprzez odpowiednie settery (w sumie 3). Czwartą metodą jest metoda wskazywana przez opcję "setup-fun". Klient wywołuje ją w momencie, kiedy wszystkie settery zostały użyte (jeśli wywoła wcześniej, setup-fun zaalarmuje o błędzie). setup-fun pobiera sparsowanego jsona manifestu (można przerobić na bezargumentową wersję, ale wtedy komponent będzie musiał ponownie wysłać prośbę o manifest do serwera, a przecież to już ma na miejscu od klienta, więc może pobrać jako argument). Po wywołaniu setup-fun powinna odbyć się inicjalizacja komponentu (np. generacja plansz w zależności od wieku w adapterze, lub przynajmniej zmapowanie wieku na trudność, tak by na podstawie tego odwzorowania sam komponent był w stanie wygenerować planszę) i przejście do startowego ekranu gry (plik pod kluczem "main-html-file").
 
 Zwróćmy uwagę na to, że nazwy implementacji setterów i funkcji startowej w adapterze nie muszą pokrywać się z nazwami kluczy. (np. implementacją settera wieku w powyższym manifeście jest setAgeOfUSer, mimo że kluczem jest "set-age") - jednak wartości pod kluczem "funName" muszą istnieć w adapterze (w przykładzie: musi istnieć funkcja o nazwie setAgeOfUSer przyjmująca jeden argument). 
 
-##Przepływ kontroli klient-koponent
+## Przepływ kontroli klient-koponent
 Obecnie zakładamy, że po ukończeniu rozgrywki, komponent liczy punkty uzyskane za rozgrywkę, i wywołuje funkcję sendScoreAndReturnControl(score). Funkcja ta wysyła punkty na konto użytkownika o ustawionym w setterze imieniu, znajdujące się w pokoju o ustawionej w setterze nazwie. Następnie zwraca kontrolę do klienta, który prosi serwer o wylosowanie kolejnej rozgrywki, i postępuje w podobny sposób (wywołuje setery, odpala setup-fun). Sposób uzyskania danych od użytkownika przez klienta znajduje się poza zakresem tej wiki - jednak zdefiniowanie różnych setterów dla różnych parametrów (zamiast np. wywoływać jedną funkcję setup-fun ze wszystkimi paramtrami) bierze pod uwagę ew. implementację, w której pobiera się dane od użytkownika stopniowo w kolejnych formularzach. Pamiętajmy, priorytetem jest maksymalna elastyczność.  
 
-##Atrapa klienta
+## Atrapa klienta
 Na potrzeby testowania adapterów utworzono atrapę klienta. Pełny kod atrapy znajduje się w plikach client.html i (w szczególności) w client.js.
 Warto jednak zwrócić uwagę na to, jak klient może odwołać się do metody adaptera skonfigurowanej w manifeście (który jest tekstem). Przypuśćmy, że chcemy wywołać implementację set-room mając sparsowany json manifestu. Kod wygląda wtedy następująco: 
 
