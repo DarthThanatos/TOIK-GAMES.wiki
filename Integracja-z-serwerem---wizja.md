@@ -75,10 +75,10 @@ Zauważmy, że konfiguracja składa się z dwóch części: części opisującej
 Teraz jednak skupmy się na opisie znaczenia opcji konfigurowalnych w pliku manifestu.
 
 ## Znaczenie opcji w manifest.json
-"game-name" - oznacza nazwę komponentu, która w domyśle powinna być unikalna w systemie, i być związana z nazwą gry
-"main-adapter-dir" - oznacza ścieżkę względną do katalogu, w którym znajduję się plik adaptera, zaczynając od katalogu głównego komponentu
-"main-adapter-file" - oznacza nazwę pliku adaptera
-"main-html-dir" - oznacza ścieżkę względną do katalogu, w którym znajduje się główny(startowy) plik html komponentu (widok), zaczynając od 
+*"game-name" - oznacza nazwę komponentu, która w domyśle powinna być unikalna w systemie, i być związana z nazwą gry
+*"main-adapter-dir" - oznacza ścieżkę względną do katalogu, w którym znajduję się plik adaptera, zaczynając od katalogu głównego komponentu
+*"main-adapter-file" - oznacza nazwę pliku adaptera
+*"main-html-dir" - oznacza ścieżkę względną do katalogu, w którym znajduje się główny(startowy) plik html komponentu (widok), zaczynając od 
 
 katalogu głównego komponentu
 	"main-html-file" - oznacza główny(startowy) plik html komponentu (zazwyczaj index.html, ale pozwalamy to konfigurować, żeby uzyskać mniejsze sprzężenie)
@@ -90,7 +90,7 @@ Zakładamy 4 metody, które muszą być obowiązkowo umieszczone w fasadzie inte
 Zwróćmy uwagę na to, że nazwy implementacji setterów i funkcji startowej w adapterze nie muszą pokrywać się z nazwami kluczy. (np. implementacją settera wieku w powyższym manifeście jest setAgeOfUSer, mimo że kluczem jest "set-age") - jednak wartości pod kluczem "funName" muszą istnieć w adapterze (w przykładzie: musi istnieć funkcja o nazwie setAgeOfUSer przyjmująca jeden argument). 
 
 ## Przepływ kontroli klient-koponent
-Obecnie zakładamy, że po ukończeniu rozgrywki, komponent liczy punkty uzyskane za rozgrywkę, i wywołuje funkcję sendScoreAndReturnControl(score). Funkcja ta wysyła punkty na konto użytkownika o ustawionym w setterze imieniu, znajdujące się w pokoju o ustawionej w setterze nazwie. Następnie zwraca kontrolę do klienta, który prosi serwer o wylosowanie kolejnej rozgrywki, i postępuje w podobny sposób (wywołuje setery, odpala setup-fun). Sposób uzyskania danych od użytkownika przez klienta znajduje się poza zakresem tej wiki - jednak zdefiniowanie różnych setterów dla różnych parametrów (zamiast np. wywoływać jedną funkcję setup-fun ze wszystkimi paramtrami) bierze pod uwagę ew. implementację, w której pobiera się dane od użytkownika stopniowo w kolejnych formularzach. Pamiętajmy, priorytetem jest maksymalna elastyczność.  
+Obecnie zakładamy, że po ukończeniu rozgrywki, komponent liczy punkty uzyskane za rozgrywkę, i wywołuje funkcję sendScoreAndReturnControl(score). Funkcja ta wysyła punkty na konto użytkownika o ustawionym w setterze imieniu, znajdujące się w pokoju o ustawionej w setterze nazwie. Następnie zwraca kontrolę do klienta, który prosi serwer o wylosowanie kolejnej rozgrywki, i postępuje w podobny sposób (wywołuje setery, odpala setup-fun). Sposób uzyskania danych od użytkownika przez klienta znajduje się poza zakresem tej wiki - jednak zdefiniowanie różnych setterów dla różnych parametrów (zamiast np. wywoływać jedną funkcję setup-fun ze wszystkimi parametrami) bierze pod uwagę ew. implementację, w której pobiera się dane od użytkownika stopniowo w kolejnych formularzach. Pamiętajmy, priorytetem jest maksymalna elastyczność.  
 
 ## Atrapa klienta
 Na potrzeby testowania adapterów utworzono atrapę klienta. Pełny kod atrapy znajduje się w plikach client.html i (w szczególności) w client.js.
