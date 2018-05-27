@@ -33,9 +33,9 @@ Saper - [przykład](http://minesweeperonline.com/)
 
 Zasady rozgrywki: Gra polega na odkrywaniu na planszy poszczególnych pól w taki sposób, aby nie natrafić na minę. Na każdym z odkrytych pól napisana jest liczba min, które bezpośrednio stykają się z danym polem (od zera do ośmiu). Jeśli oznaczymy dane pole flagą, jest ono zabezpieczone przed odsłonięciem, dzięki czemu przez przypadek nie odsłonimy miny. Gracz wygrywa jeśli poprawnie odsłoni lub oznaczy wszystkie pola. W przypadku odsłonięcia pola z miną, gracz przegrywa. W obu sytuacjach (wygranej i przegranej) gra kończy się i końcowy rezultat jest zwracany do serwera. Wynik końcowy jest obliczany proporcjonalnie do ilości pól, które gracz odkrył lub poprawnie oznaczył jako mina. Przykładowo dla planszy 10x10, rozwiązanie całości skutkuje otrzymaniem 1 punktu. Za trafienie na minę jest kara w postaci -0.5p. Rozwiązanie częściowe w ilości na przykład 60 pól skutkuje otrzymaniem 60/(10x10) - 0.5 = 0.1 punktu. Końcowy wynik nie może być mniejszy od 0.   Wstępny poziom trudności dla danego wieku wygląda następująco:
 
-Ilość kratek na planszy = wiek * 5  
+Ilość wierszy (kolumn jest zawsze 10) = wiek / 2  
 Ilość min = (wiek * 5) * 0.16  
-Minimalna ilość kratek na planszy wynosi 40, maksymalna 120. Wymiary planszy są tak dobrane, aby jak najlepiej przybliżały ilość kratek dla danego wieku, chodź nie muszą tego dokładnie odwzorowywać. Ilość min jest zaokrąglana w dół.
+Minimalna ilość wierszy na planszy wynosi 3, maksymalna 12. Wymiary planszy są tak dobrane, aby jak najlepiej przybliżały ilość kratek dla danego wieku, chodź nie muszą tego dokładnie odwzorowywać. Ilość min jest zaokrąglana.
 
 \-----------------------------------------------------------------------------------------------------
 
